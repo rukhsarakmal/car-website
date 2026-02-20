@@ -1,0 +1,95 @@
+
+.logo{
+    font-size: 25px;
+  
+}
+.heading{
+    font-size: 24px;
+font-weight: bold;
+}
+.car{
+    margin-top: -50px;
+    width: 350px;
+    height: 400px;
+    transition: all 1s;
+}
+.car:hover{
+   transform: scale(1.1);
+}
+.statistics{
+border-radius: 30px;
+ transition: all 1s;
+}
+.statistics:hover{
+     transform: scale(1.1);
+}
+.space{
+    position: relative;
+    top: -200px;
+}
+.click{
+    border-radius: 40px;
+    font-weight: 600;
+       position: relative;
+    top: -260px;
+}
+.interior{
+  height: 600px;
+    position: relative;
+    top: -200px;
+}
+.click2{
+      border-radius: 40px;
+    font-weight: 600;
+}
+.click2:hover{
+    border: 1px solid  rgb(188, 77, 77) ;
+    background-color: transparent;
+    color:  rgb(222, 29, 29);
+}
+.app{
+    margin-left: 10px;
+}
+.app:hover{
+    color: rgb(188, 77, 77);
+}
+.contact{
+border-radius: 40px;
+margin-top: -60px;
+margin-left: 750px;
+  transition: all 2s;
+}
+.contact:hover{
+     border: 1px solid  rgb(188, 77, 77) ;
+    background-color: transparent;
+    color:  rgb(222, 29, 29);
+      transform: scale(0.9);
+}
+.interiors{
+    transition: all 2s;
+}
+.interiors:hover{
+    transform: scale(1.1);
+}
+.cars{
+  transition: all 2s;
+}
+.cars:hover{
+ transform: scale(1.1);
+}
+.f1{
+    margin-top: -70px;
+}
+.image{
+  transition: all 2s;
+  margin-left: 180px;
+  width: 600px;
+  height: 600px;
+  margin-bottom: 20px;
+}
+.image:hover{
+ transform: scale(1.1);
+}
+.f2{
+    margin-top: -70px;
+}
